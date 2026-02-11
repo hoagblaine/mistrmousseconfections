@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found | Mistr Mousse</title>
+    <meta name="robots" content="noindex">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Josefin+Sans:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-gold: #D4AF37;
+            --color-cream: #F5E6D3;
+            --color-dark: #1A1612;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Josefin Sans', sans-serif;
+            background-color: var(--color-dark);
+            color: var(--color-cream);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .error-code {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(80px, 20vw, 180px);
+            font-weight: 400;
+            color: var(--color-gold);
+            line-height: 1;
+            margin-bottom: 20px;
+            opacity: 0.3;
+        }
+
+        h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(28px, 5vw, 42px);
+            font-weight: 400;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 16px;
+            opacity: 0.7;
+            max-width: 400px;
+            line-height: 1.7;
+            margin-bottom: 40px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 16px 32px;
+            background-color: var(--color-gold);
+            color: var(--color-dark);
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: transparent;
+            color: var(--color-gold);
+            outline: 2px solid var(--color-gold);
+        }
+
+        .btn:focus-visible {
+            outline: 3px solid var(--color-cream);
+            outline-offset: 3px;
+        }
+
+        .divider {
+            width: 60px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+            margin: 30px auto;
+        }
+
+        .logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 18px;
+            color: var(--color-gold);
+            letter-spacing: 2px;
+            margin-top: 60px;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="error-code">404</div>
+    <h1>Page Not Found</h1>
+    <p>
+        The page you're looking for seems to have wandered off.
+        Perhaps it went to find some macarons.
+    </p>
+    <a href="/" class="btn">Back to Home</a>
+    <div class="divider"></div>
+    <div class="logo">Mistr Mousse</div>
+</body>
+</html>

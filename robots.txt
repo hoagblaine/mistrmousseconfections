@@ -1,0 +1,13 @@
+# robots.txt for Mistr Mousse
+# https://mistrmousse.com (update with actual domain)
+
+# Allow all crawlers
+User-agent: *
+Allow: /
+
+# Sitemap location (uncomment and update when you have one)
+# Sitemap: https://mistrmousse.com/sitemap.xml
+
+# Block common non-content paths if they exist
+Disallow: /admin/
+Disallow: /private/
